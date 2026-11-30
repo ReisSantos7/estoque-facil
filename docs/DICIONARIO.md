@@ -30,5 +30,3 @@ Relações: produto pertence a grupo e unidade; cabeçalho pertence a parceiro, 
 
 O SQL exato e suas restrições estão em `schema.sql`. Produtos migrados da primeira versão recebem CODGRUPOPROD=1. O banco antigo recebe backup antes da migração.
 
-Fontes oficiais usadas para nomes e relacionamentos:
-
