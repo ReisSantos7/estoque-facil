@@ -88,13 +88,21 @@ python -m unittest discover -s tests -v
 - Exclusões que causariam saldo negativo são bloqueadas.
 - Registros vinculados possuem restrições de exclusão.
 
-## Sprint 2
+## Documentação do projeto
 
-Funcionalidades previstas para demonstração:
+- [Relatório final](docs/RELATORIO-FINAL.md)
+- [Manual de instalação e operação](docs/MANUAL.md)
+- [Arquitetura](docs/ARQUITETURA.md)
+- [Dicionário de dados](docs/DICIONARIO.md)
 
-- Cadastrar produtos.
-- Pesquisar produtos.
-- Editar produtos.
+## Organização das entregas
+
+| Sprint | Escopo |
+|---|---|
+| 1 | Requisitos, organização e estrutura técnica |
+| 2 | Cadastro, pesquisa e edição de produtos |
+| 3 | Entradas, saídas e consulta de saldo |
+| 4 | Estoque baixo e histórico de movimentações |
 
 ## Finalidade
 
