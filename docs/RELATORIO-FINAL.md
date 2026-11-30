@@ -128,6 +128,10 @@ python -m unittest discover -s tests -v
 
 A descrição acima registra a cobertura presente no código; não constitui uma medição percentual de cobertura. Testes HTTP não substituem a conferência visual das telas. Resultados de uma execução devem ser lidos no terminal, sem deduzir aprovação apenas pela existência dos arquivos.
 
+### Resultado da execução de 30/11/2026
+
+A suíte foi executada sobre o código do repositório em Linux, Python 3.12 e Flask 3.1.2, usando bancos temporários. Resultado: **55 execuções, sem falhas, em 2,830 segundos**. A contagem inclui repetições decorrentes de herança/importação de testes; não corresponde a 55 cenários únicos. Essa execução é distinta do ambiente macOS/Python 3.14 utilizado pelo autor.
+
 ### Cenário reproduzível da Sprint 4
 
 Em um banco de demonstração, cadastre um produto com mínimo 5, confirme entrada de 10 e saída de 7. O saldo esperado é 3, com indicação de estoque baixo. O extrato deve mostrar a entrada e a saída, com saldo final 3. Uma nova entrada de 2 leva o saldo a 5 e retira o produto do filtro de estoque baixo. Esses valores são um cenário de validação, não registros inseridos automaticamente.
