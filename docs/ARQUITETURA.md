@@ -9,7 +9,9 @@ Aplicação web monolítica local, com backend orientado a objetos e persistênc
 | ProdutoRepository | Conexões, migração, consultas, persistência de produtos e tabelas de apoio |
 | ProdutoService | Validação do cadastro e edição de produtos |
 | CadastroService | Criação de grupos, parceiros e versões de TOP |
-| NotaService | Lançamento, edição, confirmação transacional, consulta das notas e extrato |
+| NotaService | Lançamento, edição, confirmação transacional, exclusão com reversão, consulta das notas e extrato |
+| GerenciamentoService | Exclusão de cadastros com proteção de vínculos e saldos |
+| DatabaseExplorer | Consultas SQL somente de leitura, com limites de tempo e linhas |
 
 ## Confirmação de nota
 
@@ -27,4 +29,6 @@ SQL parametrizado, validação no servidor, escape automático HTML, token CSRF,
 
 ## Validação executada
 
-20 testes automatizados aprovados: cadastro, pesquisa sem acentos, edição, persistência, duplicidade, campos inválidos, relacionamentos, CSRF/HTML, entrada/saída, saldo, extrato, TOP sem estoque, histórico da TOP, pedidos, edição/exclusão de pendentes, bloqueio de unidade, rollback de múltiplos itens, quantidades fracionadas, concorrência e migração do banco anterior. Os testes de rotas verificam renderização HTTP; não substituem a conferência visual no navegador do usuário.
+Em 30/11/2026, a suíte do código publicado foi executada em Linux, Python 3.12 e Flask 3.1.2: `python -m unittest discover -s tests -v`. Resultado: **55 execuções, sem falhas, em 2,830 segundos**. A contagem inclui testes herdados/importados executados mais de uma vez; não representa 55 cenários únicos. O ambiente do autor utiliza Python 3.14 no macOS.
+
+Os testes cobrem produtos, movimentações, transações, filtros, exclusões, DBExplorer e rotas HTTP. A execução utiliza bancos temporários e não altera o banco do autor. Os testes HTTP não substituem a conferência visual no navegador.
